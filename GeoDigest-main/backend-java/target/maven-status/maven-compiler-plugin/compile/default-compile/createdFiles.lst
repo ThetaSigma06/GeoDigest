@@ -1,9 +1,0 @@
-com\geodigest\config\WebConfig.class
-com\geodigest\repository\UserRepository.class
-com\geodigest\service\NodeWorkerClient.class
-com\geodigest\model\ArticleDigest$1.class
-com\geodigest\model\User.class
-com\geodigest\service\NodeWorkerClient$2.class
-com\geodigest\security\JwtAuthInterceptor.class
-com\geodigest\service\NodeWorkerClient$1.class
-com\geodigest\security\JwtService.class
